@@ -1,7 +1,7 @@
 {
-  "name": "my-project",
-  "version": "0.1.0",
-  "description": "Created from aeonsage-project-template",
+  "name": "codepulse",
+  "version": "1.0.0",
+  "description": "Production-grade TypeScript project template with 4-layer automated quality pipeline",
   "type": "module",
   "main": "dist/index.js",
   "scripts": {
