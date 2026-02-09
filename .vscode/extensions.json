@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "vitest.explorer",
+    "ryanluker.vscode-coverage-gutters",
+    "usernamehw.errorlens",
+    "sonarsource.sonarlint-vscode",
+    "eamodio.gitlens",
+    "stylelint.vscode-stylelint",
+    "naumovs.color-highlight",
+    "deque-systems.vscode-axe-linter",
+    "wix.import-cost"
+  ],
+  "unwantedRecommendations": []
+}

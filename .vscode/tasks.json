@@ -1,0 +1,79 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build",
+      "type": "shell",
+      "command": "pnpm build",
+      "problemMatcher": ["$tsc"],
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "Test",
+      "type": "shell",
+      "command": "pnpm test",
+      "problemMatcher": [],
+      "group": { "kind": "test", "isDefault": true }
+    },
+    {
+      "label": "Test: Watch",
+      "type": "shell",
+      "command": "pnpm test:watch",
+      "isBackground": true,
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "Test: Coverage",
+      "type": "shell",
+      "command": "pnpm test:coverage",
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "Lint",
+      "type": "shell",
+      "command": "pnpm lint",
+      "problemMatcher": []
+    },
+    {
+      "label": "CSS Lint",
+      "type": "shell",
+      "command": "pnpm lint:css",
+      "problemMatcher": []
+    },
+    {
+      "label": "QA: Full Pipeline",
+      "type": "shell",
+      "command": "pnpm qa",
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "QA: Auto-Fix + Check",
+      "type": "shell",
+      "command": "pnpm qa:full",
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "Fix: Auto-Fix All",
+      "type": "shell",
+      "command": "pnpm fix",
+      "problemMatcher": []
+    },
+    {
+      "label": "Health Check",
+      "type": "shell",
+      "command": "pnpm health",
+      "problemMatcher": [],
+      "group": "test"
+    },
+    {
+      "label": "Dead Code Scan",
+      "type": "shell",
+      "command": "pnpm dead-code",
+      "problemMatcher": []
+    }
+  ]
+}

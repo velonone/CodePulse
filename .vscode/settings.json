@@ -1,0 +1,25 @@
+{
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.stylelint": "explicit"
+  },
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/dist": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/coverage": true
+  },
+  "vitest.enable": true,
+  "coverage-gutters.coverageFileNames": [
+    "coverage/lcov.info",
+    "coverage/cobertura-coverage.xml"
+  ],
+  "errorLens.enabledDiagnosticLevels": ["error", "warning"],
+  "stylelint.validate": ["css"],
+  "css.validate": false,
+  "color-highlight.markerType": "dot-before",
+  "axe-linter.rules": ["wcag2a", "wcag2aa", "best-practice"]
+}

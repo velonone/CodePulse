@@ -1,0 +1,28 @@
+#!/bin/sh
+# Pre-commit hook: auto-format staged files
+# Installed automatically by `pnpm postinstall`
+
+ROOT=$(git rev-parse --show-toplevel 2>/dev/null)
+[ -z "$ROOT" ] && exit 0
+
+# Auto-format staged JS/TS files with oxfmt
+CHANGED_TS=$(git diff --cached --name-only --diff-filter=ACM -- '*.ts' '*.tsx' '*.js' '*.jsx' | head -1)
+if [ -n "$CHANGED_TS" ]; then
+  TS_FILES=$(git diff --cached --name-only --diff-filter=ACM -- '*.ts' '*.tsx' '*.js' '*.jsx')
+  if command -v npx >/dev/null 2>&1; then
+    echo "[pre-commit] Formatting TS/JS files..."
+    (cd "$ROOT" && npx oxfmt --write $TS_FILES 2>/dev/null) || true
+    git add $TS_FILES 2>/dev/null || true
+  fi
+fi
+
+# Auto-fix staged CSS files with Stylelint
+CHANGED_CSS=$(git diff --cached --name-only --diff-filter=ACM -- '*.css' | head -1)
+if [ -n "$CHANGED_CSS" ]; then
+  CSS_FILES=$(git diff --cached --name-only --diff-filter=ACM -- '*.css')
+  if command -v npx >/dev/null 2>&1; then
+    echo "[pre-commit] Checking CSS files..."
+    (cd "$ROOT" && npx stylelint --fix $CSS_FILES 2>/dev/null) || true
+    git add $CSS_FILES 2>/dev/null || true
+  fi
+fi
