@@ -183,6 +183,29 @@ If your project has no CSS:
 2. Remove `.stylelintrc.json`
 3. Remove `lint:css` scripts
 
+## Third-Party Tools Disclaimer
+
+CodePulse is a **configuration template** that references and configures the following
+third-party open-source tools. It does NOT include or redistribute their source code:
+
+| Tool | License | Usage |
+|------|---------|-------|
+| [TypeScript](https://github.com/microsoft/TypeScript) | Apache-2.0 | Language compiler |
+| [oxlint](https://github.com/nicolo-ribaudo/oxlint) | MIT | Code linting |
+| [oxfmt](https://github.com/nicolo-ribaudo/oxfmt) | MIT | Code formatting |
+| [Stylelint](https://github.com/stylelint/stylelint) | MIT | CSS linting |
+| [Vitest](https://github.com/vitest-dev/vitest) | MIT | Testing framework |
+| [knip](https://github.com/webpro-nl/knip) | ISC | Dead code detection |
+| [Zod](https://github.com/colinhacks/zod) | MIT | Runtime validation |
+| [pnpm](https://github.com/pnpm/pnpm) | MIT | Package manager |
+
+VS Code extensions referenced in `.vscode/extensions.json` are installed separately
+by the user through the VS Code Marketplace and are subject to their own licenses.
+
+All tools are used as **devDependencies** or **recommended extensions** only.
+CodePulse itself contains no third-party code — only configuration files,
+rule documents, and utility scripts authored by VelonLabs.
+
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE)
