@@ -206,6 +206,33 @@ All tools are used as **devDependencies** or **recommended extensions** only.
 CodePulse itself contains no third-party code — only configuration files,
 rule documents, and utility scripts authored by VelonLabs.
 
+## Acknowledgments
+
+CodePulse stands on the shoulders of outstanding open-source projects.
+We are deeply grateful to the maintainers and contributors of:
+
+- **[TypeScript](https://github.com/microsoft/TypeScript)** by Microsoft — the foundation of type-safe JavaScript
+- **[oxc](https://github.com/oxc-project/oxc)** (oxlint, oxfmt) by Boshen & contributors — blazing-fast linting and formatting
+- **[Stylelint](https://github.com/stylelint/stylelint)** — keeping CSS clean and consistent
+- **[Vitest](https://github.com/vitest-dev/vitest)** by Anthony Fu & team — modern, fast testing
+- **[knip](https://github.com/webpro-nl/knip)** by Lars Kappert — finding unused code so projects stay lean
+- **[Zod](https://github.com/colinhacks/zod)** by Colin McDonnell — runtime type safety made simple
+- **[pnpm](https://github.com/pnpm/pnpm)** by Zoltan Kochan & team — fast, disk-efficient package management
+- **[VS Code](https://github.com/microsoft/vscode)** by Microsoft — the editor that ties it all together
+
+VS Code extension authors:
+- **[Vitest Explorer](https://marketplace.visualstudio.com/items?itemName=vitest.explorer)** — test runner integration
+- **[Coverage Gutters](https://marketplace.visualstudio.com/items?itemName=ryanluker.vscode-coverage-gutters)** by Ryan Luker — inline coverage
+- **[Error Lens](https://marketplace.visualstudio.com/items?itemName=usernamehw.errorlens)** — instant error visibility
+- **[SonarLint](https://marketplace.visualstudio.com/items?itemName=sonarsource.sonarlint-vscode)** by SonarSource — deep code analysis
+- **[GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)** by GitKraken — git superpowers
+- **[Color Highlight](https://marketplace.visualstudio.com/items?itemName=naumovs.color-highlight)** — inline color preview
+- **[axe Linter](https://marketplace.visualstudio.com/items?itemName=deque-systems.vscode-axe-linter)** by Deque — accessibility checking
+- **[Import Cost](https://marketplace.visualstudio.com/items?itemName=wix.import-cost)** by Wix — package size awareness
+
+Thank you to everyone who builds and maintains open-source tools.
+Your work makes projects like CodePulse possible.
+
 ## License
 
 MIT — see [LICENSE](LICENSE)
